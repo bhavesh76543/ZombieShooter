@@ -1,0 +1,8 @@
+.vs/
+out/
+bin/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
